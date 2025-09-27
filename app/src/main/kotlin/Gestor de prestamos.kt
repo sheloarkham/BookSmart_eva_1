@@ -1,0 +1,20 @@
+
+
+
+object GestorPrestamos {
+
+    //Si el usuario se atraso en devolver el libro, se le cobra una multa de $500 pesos por día.
+    fun calcularMulta(diasRetraso: Int): Double = if (diasRetraso > 0) diasRetraso * 500.0 else 0.0
+
+    //sirve para calcular cuánto se descuenta del monto total segun el porcentaje que le pases.
+    fun aplicarDescuento(monto: Double, porcentaje: Int): Double = monto * porcentaje / 100
+
+    fun mostrarResumenFinal(subtotal: Double, descuento: Double, multa: Double) {
+        val total = subtotal - descuento + multa
+        println("\nResumen Final:")
+        println("Subtotal: $$subtotal")
+        println("Descuento: -$${"%.0f".format(descuento)}")
+        println("Multa: +$${"%.0f".format(multa)}")
+        println("Total a pagar: $${"%.0f".format(total)}")
+    }
+}

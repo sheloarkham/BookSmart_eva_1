@@ -1,3 +1,4 @@
+//Clase que hereda atributos de la clase Libro
 class LibroDigital (titulo: String,
                     autor: String,
                     precioBase: Double,
