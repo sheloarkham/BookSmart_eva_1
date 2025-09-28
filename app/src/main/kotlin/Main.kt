@@ -74,8 +74,9 @@ suspend fun main() {
             //Si es físico y no se puede prestar, se descarta y se muestra el mensaje
             if (it is LibroFisico && !it.permitePrestar) {
                 println("El libro '${it.titulo}' de ${it.autor} es de referencia y no puede ser prestado.")
+            } else {2
+                librosValidos.add(it)
             }
-
         }
 
         //Asigna los libros válidos a la lista principal
