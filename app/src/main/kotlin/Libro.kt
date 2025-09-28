@@ -1,4 +1,4 @@
-//Creamos la clase libro con open para que pueda heredar sus atributos
+//Creamos la clase libro con open para que las clases hijos puedan heredar sus atributos
 open class Libro (val titulo: String,
                   val autor: String,
                   val precioBase: Double,

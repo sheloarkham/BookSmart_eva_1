@@ -9,10 +9,12 @@ object GestorPrestamos {
     //sirve para calcular cuánto se descuenta del monto total segun el porcentaje que le pases.
     fun aplicarDescuento(monto: Double, porcentaje: Int): Double = monto * porcentaje / 100
 
+    //Muestra un resumen de los productos seleccionados
+    //"%.0f".format(valor) Usamos esto para limitar los decimales que aparecen
     fun mostrarResumenFinal(subtotal: Double, descuento: Double, multa: Double) {
         val total = subtotal - descuento + multa
         println("\nResumen Final:")
-        println("Subtotal: $$subtotal")
+        println("Subtotal: $${"%1.0f".format(subtotal)}")
         println("Descuento: -$${"%.0f".format(descuento)}")
         println("Multa: +$${"%.0f".format(multa)}")
         println("Total a pagar: $${"%.0f".format(total)}")
