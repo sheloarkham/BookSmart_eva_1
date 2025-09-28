@@ -6,7 +6,7 @@ open class Libro (val titulo: String,
                   val categoria: String
 ){
     //Aca basicamente hacemos que el precio del libro se transforme a Double.
-    open fun  precioFinal(): Double = precioBase.toDouble()
+    open fun  precioFinal(): Double = precioBase
     }
 
 

@@ -73,8 +73,8 @@ suspend fun main() {
         seleccionados.forEach {
             //Si es físico y no se puede prestar, se descarta y se muestra el mensaje
             if (it is LibroFisico && !it.permitePrestar) {
-                println("El libro '${it.titulo}' es de referencia y no puede ser prestado.")
-            } else {
+                println("El libro '${it.titulo}' de ${it.autor} es de referencia y no puede ser prestado.")
+            } else {2
                 librosValidos.add(it)
             }
         }
@@ -85,7 +85,7 @@ suspend fun main() {
         //Muestra los libros válidos seleccionados
         if (librosSeleccionados.isNotEmpty()) {
             println("\nLibros seleccionados válidos para préstamo:")
-            librosSeleccionados.forEach { println("- ${it.titulo}") }
+            librosSeleccionados.forEach { println("- ${it.titulo} de ${it.autor} ") }
         }
 
         //Si no hay libros válidos, se muestra un mensaje por pantalla
