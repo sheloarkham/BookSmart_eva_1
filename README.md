@@ -1,23 +1,57 @@
-# BookSmart_Eva_1
+# BookSmart – Evaluación Unidad 1
 
-This project uses [Gradle](https://gradle.org/).
-To build and run the application, use the *Gradle* tool window by clicking the Gradle icon in the right-hand toolbar,
-or run it directly from the terminal:
+Proyecto Kotlin desarrollado para la evaluación de la Unidad 1 del curso *Desarrollo de Aplicaciones Móviles*. Simula el flujo de préstamo de libros físicos y digitales, integrando herencia, corrutinas, validaciones, manejo de errores y funciones modulares.
 
-* Run `./gradlew run` to build and run the application.
-* Run `./gradlew build` to only build the application.
-* Run `./gradlew check` to run all checks, including tests.
-* Run `./gradlew clean` to clean all build outputs.
+---
 
-Note the usage of the Gradle Wrapper (`./gradlew`).
-This is the suggested way to use Gradle in production projects.
+## Funcionalidades principales
 
-[Learn more about the Gradle Wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html).
+- Catálogo de libros con distinción entre físicos y digitales
+- Validación de selección de libros prestables
+- Simulación de entrega con corrutinas (`delay`)
+- Cálculo de subtotal, descuento y multa con manejo de errores (`try-catch`)
+- Presentación clara del resumen final
+- Modularización de funciones para selección, tipo de usuario y días de retraso
 
-[Learn more about Gradle tasks](https://docs.gradle.org/current/userguide/command_line_interface.html#common_tasks).
+---
 
-This project follows the suggested multi-module setup and consists of the `app` and `utils` subprojects.
-The shared build logic was extracted to a convention plugin located in `buildSrc`.
+## Indicadores evaluados
 
-This project uses a version catalog (see `gradle/libs.versions.toml`) to declare and version dependencies
-and both a build cache and a configuration cache (see `gradle.properties`).
+| Indicador | Implementación |
+|-----------|----------------|
+| IE 1.1.1 – Tipos de datos | Uso de `Int`, `Double`, `String`, `Boolean`, `List` |
+| IE 1.1.2 – Operadores aritméticos | Cálculo de subtotal, descuento, multa |
+| IE 1.1.3 – Condicionales | Validación de entradas, tipo de usuario, préstamo |
+| IE 1.2.1 – Funciones modulares | `solicitarLibros()`, `solicitarTipoUsuario()` |
+| IE 1.2.2 – Colecciones | Listas de catálogo, préstamos, selección |
+| IE 1.2.3 – Funciones de orden superior | `map`, `forEach`, `sumOf`, `mapNotNull` |
+| IE 1.2.4 – Iteración y presentación | Catálogo, resumen, simulación con `forEachIndexed` |
+| IE 1.3.1 – Herencia | `LibroFisico` y `LibroDigital` heredan de `Libro` |
+| IE 1.3.2 – Polimorfismo | `precioFinal()` sobrescrito |
+| IE 1.3.3 – Corrutinas | `suspend fun main()`, `delay()` |
+| IE 1.3.4 – Manejo de errores | `try-catch` en subtotal, descuento, multa |
+
+---
+
+## 🛠️ Estructura del proyecto
+
+BookSmart_Eva_1/ ├── app/ │ └── src/ │ └── main/ │ └── kotlin/ │ ├── Main.kt │ ├── libro.kt │ ├── prestamo.kt │ └── gestorPrestamos.kt └── utils/
+
+Código
+
+---
+
+## Ejecución
+
+Este proyecto se ejecuta en **IntelliJ IDEA 2025.2** con **JDK 21** y **Kotlin 2.2.0**.  
+Para simular el flujo completo, simplemente corre `Main.kt`.
+
+---
+
+## Estado del proyecto
+
+✔️ Cumple con todos los indicadores de la guía  
+✔️ Modularizado y validado  
+✔️ Listo para entrega y presentación
+
+---
