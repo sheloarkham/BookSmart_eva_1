@@ -55,3 +55,5 @@ Para simular el flujo completo, simplemente corre `Main.kt`.
 ✔️ Listo para entrega y presentación
 
 ---
+
+El archivo `Main.kt` contiene una función `main()` ejecutable que llama a `ejecutarPrograma()` usando `runBlocking`. Esto permite mantener la lógica asincrónica con corutinas (`delay()`) sin perder compatibilidad con IntelliJ IDEA.
