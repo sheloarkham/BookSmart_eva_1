@@ -1,6 +1,3 @@
-
-
-
 object GestorPrestamos {
 
     //Si el usuario se atraso en devolver el libro, se le cobra una multa de $500 pesos por día.
@@ -11,12 +8,21 @@ object GestorPrestamos {
 
     //Muestra un resumen de los productos seleccionados
     //"%.0f".format(valor) Usamos esto para limitar los decimales que aparecen
-    fun mostrarResumenFinal(subtotal: Double, descuento: Double, multa: Double) {
+    fun mostrarResumenFinal(subtotal: Double, descuento: Double, multa: Double, tipoUsuario: Int) {
         val total = subtotal - descuento + multa
+
+        val motivoDescuento = when (tipoUsuario) {
+            1 -> "Estudiante"
+            2 -> "Docente"
+            3 -> "Usuario externo"
+            else -> "Usuario desconocido"
+        }
+
         println("\nResumen Final:")
-        println("Subtotal: $${"%1.0f".format(subtotal)}")
-        println("Descuento: -$${"%.0f".format(descuento)}")
+        println("Subtotal: $${"%.0f".format(subtotal)}")
+        println("Descuento aplicado por ser $motivoDescuento: -$${"%.0f".format(descuento)}")
         println("Multa: +$${"%.0f".format(multa)}")
         println("Total a pagar: $${"%.0f".format(total)}")
     }
+
 }

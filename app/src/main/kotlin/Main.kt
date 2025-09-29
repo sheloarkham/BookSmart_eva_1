@@ -212,6 +212,6 @@ suspend fun main() {
         println("------------------------------------------------------------")
     }
 
-    GestorPrestamos.mostrarResumenFinal(subtotal, descuento, multa)
+    GestorPrestamos.mostrarResumenFinal(subtotal, descuento, multa,tipoUsuario)
     println("Tiempo estimado para retiro/activación digital: 3 días hábiles.")
 }
